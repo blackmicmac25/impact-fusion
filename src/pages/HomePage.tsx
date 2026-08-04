@@ -8,7 +8,7 @@ import {
 
 // --- CONFIGURATION & ASSETS ---
 const IMAGES = {
-    hero: "https://i.ibb.co/zTRMx1pq/Ibbo.png",
+    hero: "/images/hero-coach.png",
     conference: "https://i.ibb.co/RGdQWXCF/1699862777114.jpg",
     coaching: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1000&auto=format&fit=crop",
     workshop: "https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=1000&auto=format&fit=crop",
@@ -130,12 +130,12 @@ const Hero = () => {
                      <motion.div 
                         initial={{ scale: 0.9, opacity: 0 }}
                         animate={{ scale: 1, opacity: 1 }}
-                        className="relative w-full max-w-md aspect-[4/5] overflow-hidden shadow-2xl z-20 border-b-8 border-r-8 border-impact-orange"
+                        className="relative w-full max-w-md z-20"
                     >
                         <ImageWithFallback 
                             src={IMAGES.hero} 
                             alt="Coach en conférence" 
-                            className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                            className="w-full h-full object-contain drop-shadow-[0_0_40px_rgba(255,159,28,0.3)] transition-all duration-700"
                             priority={true}
                         />
                     </motion.div>
